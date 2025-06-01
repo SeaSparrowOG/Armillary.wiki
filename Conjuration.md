@@ -4,7 +4,7 @@
 In vanilla, Conjuration can be bland after a while. While the summons themselves are visually stunning, the lack of interaction with them is painful, and it is not even addressed in mods. Armillary aims to change that.
 ### Mechanic changes
 * **Cost Reduction**
-As with other schools of Magic, the cost of Conjuration spells can only be reduced by up to 75%.
+As with other schools of Magic, the cost of Conjuration spells is reduced by leveling conjuration. At level 15, the cost is reduced by 25%. At level 50, the cost is reduced by 50%. At level 100, it is reduced by 66.6%, and continues to be decreased (up to 75% off at level 150). The exact formula is 1 / (1 + 0.02 * skill level).
 * **Necromancy**
 Low level necromancy spells will not be able to raise people (ActorTypeNPC), and even lower level spells will not be usable while you are in combat. Necromancy is more difficult early on, but scales much better than Invocation. Additionally, all Necromancy spells are Binding, with relatively low Binding costs. 
 * **Invocation**
@@ -24,8 +24,8 @@ Total Perk Count: **16**
 Conjurer Perks - These perks make up the center of the perk tree and are useful for all builds.
 | Perk | Requirement | Description |
 | -------- | :----: | ----------- |
-| Evoker | \- | **Rank 1:** Conjuration spells are **25**% cheaper. |
-| | 50 | **Rank 2:** Conjuration spells are **50**% cheaper, and it is **25**% easier to Bind them. |
+| Evoker | \- | **Rank 1:** Conjuration spells last **25**%. |
+| | 50 | **Rank 2:** Conjuration spells last **50**% longer, and are **25**% easier to Bind. |
 | Release | 30 | You can hold shift and activate a friendly summoned or reanimated creature to release it from your service. |
 | Contract | 60 | While you commmand a summoned or reanimated creature, you gain 10% Magic Resist and 50 Armor. |
 | Cruel Gatekeeper | 90 | Enemy summoned or reanimated creatures last only a fifth as long. |
