@@ -6,7 +6,7 @@ In vanilla, Conjuration can be bland after a while. While the summons themselves
 * **Cost Reduction**
 As with other schools of Magic, the cost of Conjuration spells is reduced by leveling conjuration. At level 15, the cost is reduced by 25%. At level 50, the cost is reduced by 50%. At level 100, it is reduced by 66.6%, and continues to be decreased (up to 75% off at level 150). The exact formula is 1 / (1 + 0.02 * skill level).
 * **Necromancy**
-Low level necromancy spells will not be able to raise people (ActorTypeNPC), and even lower level spells will not be usable while you are in combat. Necromancy is more difficult early on, but scales much better than Invocation. Additionally, all Necromancy spells are Binding, with relatively low Binding costs. 
+Low level necromancy spells will not be able to raise people (ActorTypeNPC), and even lower level spells will not be usable while you are in combat. Necromancy is more difficult early on, but scales much better than Invocation. Skilled necromancers will be able to Bind spells. 
 * **Invocation**
 Invocation is the practice of conjuring different beings, be that from the depths of Oblivion, or the wastes of the Soul Cairn. The advantage over necromancy is apparent: These creatures are immediately available, and are as such more valuable by default. Armillary focuses on this aspect, by empowering them on summon, as well as empowering the user.
 * **Armamancy**
@@ -26,11 +26,7 @@ Total Perk Count: **20**
 | Evoker | \- | **Rank 1:** Conjuration spells last **50**%. |
 | | 50 | **Rank 2:** Conjuration spells last **100**% longer. |
 
-| Conjuration Casting Mastery | 25 | You can now dual cast Conjuration spells. Conjuration spells are cast twice as fast. |
-| Evoker's Reach | 60 | The range of your conjuration spells is increased by 10. |
-| Evoker's Authority | 90 | Enemy Conjured or Reanimated minions last 1/10th as long. |
-
-**Summoner Perks:** These perks make up the left side of the perk tree and focus on Atronachs, that are most useful to Mages.
+**Summoner Perks:** These perks make up the left side of the perk tree and focus on Summons, being most useful to combat casters.
 | Perk | Requirement | Description |
 | -------- | :----: | ----------- |
 | Summoner |  25 | You are able to summon creatures twice as far and for twice as long. |
