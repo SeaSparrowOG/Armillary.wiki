@@ -20,42 +20,43 @@ In both instances, the experience is calculated based on the post-mitigation dam
 ### Quality of Life
 * Conjuration spells now have **50**% more range by default.
 ### Perks
-Total Perk Count: **16**
-Conjurer Perks - These perks make up the center of the perk tree and are useful for all builds.
+Total Perk Count: **20**
 | Perk | Requirement | Description |
 | -------- | :----: | ----------- |
-| Evoker | \- | **Rank 1:** Conjuration spells last **25**%. |
-| | 50 | **Rank 2:** Conjuration spells last **50**% longer, and are **25**% easier to Bind. |
-| Release | 30 | You can hold shift and activate a friendly summoned or reanimated creature to release it from your service. |
-| Contract | 60 | While you commmand a summoned or reanimated creature, you gain 10% Magic Resist and 50 Armor. |
-| Cruel Gatekeeper | 90 | Enemy summoned or reanimated creatures last only a fifth as long. |
+| Evoker | \- | **Rank 1:** Conjuration spells last **50**%. |
+| | 50 | **Rank 2:** Conjuration spells last **100**% longer. |
 
-Atromancer Perks - These perks make up the left side of the perk tree and focus on Atronachs, that are most useful to Mages.
+| Conjuration Casting Mastery | 25 | You can now dual cast Conjuration spells. Conjuration spells are cast twice as fast. |
+| Evoker's Reach | 60 | The range of your conjuration spells is increased by 10. |
+| Evoker's Authority | 90 | Enemy Conjured or Reanimated minions last 1/10th as long. |
+
+**Summoner Perks:** These perks make up the left side of the perk tree and focus on Atronachs, that are most useful to Mages.
 | Perk | Requirement | Description |
 | -------- | :----: | ----------- |
-| Atromancer | 25 | **Rank 1:** Conjured Daedra last twice as long. |
-| | 50 | **Rank 2:** Conjured Daedra can be summoned twice as far away and last twice as long. |
-| Friendly Fire | 40 | You can strike elemental atronachs with spells they are immune to to heal them for that ammount. |
-| Mighty Conjuring | 60 | Dual cast summoning an elemental atronach greatly empowers it, and causes a powerful elemental explosion where it is summoned. |
-| Covenant | 80 | You can control an additional summoned creature. Elemental Atronachs also increase your Elemental Resistance by 25% while they are near you. |
+| Summoner |  25 | You are able to summon creatures twice as far and for twice as long. |
+| Cruel Rejuvination | 30 | Striking a summon with an **Elemental** spell they are immmune to heals them. 25 seconds cooldown per summon. |
+| Elemental Pact | 40 | Each active elemental summon boosts your **Elemental** Resistance by **10**% (up to **30**%) and your **Elemental** Damage by **5**% (up to **15**%). |
+| Specialization: Summoning | 50 | You can only specialize on only 1 path within each School of Magic. You can control an additional conjured minion. |
+| Mighty Conjuring | 60 | When you summon a creature, a small explosion is triggered at the summon location. Elemental summons have additional effects. |
+| Strength in Numbers | 80 | While you control 2 or more summoned or **Reanimated** minions, you gain **150** Armor and **15**% Magic Resistance. |
+| Gatekeeper | 100 | Enemy Conjured and **Reanimated** minions last only 1/10th as long. You can control an additional conjured minion. |
 
-Necromancer Perks - These perks are to the right of the Conjurer perks and focus on Reanimation, being most useful to dedicated builds.
+**Necromancer Perks:** Perks aimed at necromancer builds, with powerful cross-tree synergies.
 | Perk | Requirement | Description |
 | -------- | :----: | ----------- |
-| Necromancer | 25 | **Rank 1:** Necromancy spells are **25**% easier to Bind. |
-| | 50 | **Rank 2:** Necromancy spells are **50**% easier to Bind. |
-| Specter Binding | 40 | **Rank 1:** Outside combat, hold shift and activate a corpse up to level 20 to raise a specter that will follow you until it dies. In combat, the specter morphs into an ghost of its former self. |
-| | 80 | **Rank 2:** Outside combat, hold shift and activate a corpse up to level 50 to raise a specter that will follow you until it dies. In combat, the specter morphs into an ghost of its former self. |
-| Rot Contract | 60 | If you would be dealt physical damage, it is first dealt to friendly reanimated undead. |
-| As Horde | 80 | You can control 2 additional reanimated creatures. |
+| Necromancer |  25 | You are now able to reanimate **Humanoid** corpses. **Binding** Necromancy spells is **25**% easier. |
+| Unflinching | 30 | **Reanimated** undead gain **250** Armor and **25**% Magic Resistance. |
+| Eternal Servitude | 40 | **Reanimated** undead now last forever, but bind some of your Magicka based on the spell used. | 
+| Specialization: Necromancy | 50 | You can only specialize on only 1 path within each School of Magic. You can control 2 additional **Reanimated** undead. |
+| Power of the Grave | 60 | **Reanimated** undead gain a buff based on the spell that revived them. |
+| Bound in Blood | 80 | Reanimation spells are **50**% easier to cast, but also **Bind** Health in addition to Magicka. |
+| Crypt Keeper | 100 | In combat, passively summon Wraiths from the corpses of slain Humanoids. You can control up to 3 Wraiths. |
 
-Armamancy Perks - These perks make up the right side of the perk tree and are geared towards spellsword builds.
+**Armamancer Perks:** Perks aimed at spellblades, with additional support for other Conjuration trees.
 | Perk | Requirement | Description |
 | -------- | :----: | ----------- |
-| Sharp Binding | 25 | **Rank 1:** Bound weapons deal **25**% more damage. |
-| | 50 | **Rank 2:** Bound weapons deal **50**% more damage. |
-| Mystical Binding | 40 | If you control an elemental Atronach, Bound Weapons deal additional Elemental damage. If you control a reanimated undead, Bound Weapons deal additional Poison damage. Bound weapons soul trap enemies. |
-| Resonance in Cacophony | 60 | Bound Weapons reduce the Magic Resist of enemies by **25**% for **10** seconds. |
-| Living Armory | 80 | Dual Casting a bound weapon spell also animates it for **90** seconds, and summons a copy of that weapon to your right hand. You can only control 1 Animated Bound Weapon. |
-
-Capstone - Located between Necromancy and Invocation, with a requirement of 100 Conjuration: "**Master Conjurer:** Conjuration spells are **75%** cheaper and **50**% easier to Bind. 
+| Armamancer | 25 | Bound Weapons now summon Mystic Weapons instead, which deal more damage. |
+| Soul Rending | 40 | Bound Weapons now Soul Trap the target and reduce their Magic Resistance by **25**% for 10 seconds. |
+| Spectral Waltz | 70 | Power Attacking with Bound Weapons turns you Ethereal for **5** seconds and rapidly regenerate your Stamina. This effect only applies once every 1 minute per target. |
+| Resonance | 40 | Bound Weapons are stronger based on the number and type of summons you control. |
+| Living Armory | 70 | Dual Casting a Bound Weapon spell also summons it as an ally for 30 seconds. |
